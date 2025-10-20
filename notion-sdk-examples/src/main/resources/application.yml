@@ -6,7 +6,7 @@ logging:
         org:
             springframework: INFO
 notion:
-    api-token: ${NOTION_API_TOKEN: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}
+    api-token: ${NOTION_API_TOKEN:}
     base-url: https://api.notion.com/v1
     connect-timeout: 30
     enable-logging: true

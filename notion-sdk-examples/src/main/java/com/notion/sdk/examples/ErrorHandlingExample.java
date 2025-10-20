@@ -16,7 +16,7 @@ public class ErrorHandlingExample {
     private static final Logger logger = LoggerFactory.getLogger(ErrorHandlingExample.class);
     
     public static void main(String[] args) {
-        String apiToken = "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";
+        String apiToken = "";
         
         try {
             NotionClient client = new NotionClient(apiToken);

@@ -23,7 +23,7 @@ public class NotionApiExamples {
     
     public static void main(String[] args) {
         // 替换为你的实际 Notion API Token
-        String apiToken = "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";
+        String apiToken = "";
         
         if (apiToken == null || apiToken.trim().isEmpty()) {
             logger.error("请设置 NOTION_API_TOKEN 环境变量");
@@ -57,7 +57,7 @@ public class NotionApiExamples {
     private static void retrievePageExample(NotionClient client) {
         logger.info("=== 示例 1: 获取页面信息 ===");
         
-        String pageId = "2725ee575bb380f9a2a5c1ddb5c12203";
+        String pageId = "";
         
         try {
             Page page = client.pages().retrieve(pageId);
@@ -80,7 +80,7 @@ public class NotionApiExamples {
         logger.info("=== 示例 2: 创建页面 ===");
         
         // 注意：这里使用的是测试数据库 ID，实际使用时需要替换为真实的数据库 ID
-        String databaseId = "2725ee575bb380f9a2a5c1ddb5c12203";
+        String databaseId = "";
         
         try {
             // 创建父对象（数据库）
@@ -121,7 +121,7 @@ public class NotionApiExamples {
     private static void updatePageExample(NotionClient client) {
         logger.info("=== 示例 3: 更新页面 ===");
         
-        String pageId = "2725ee575bb380f9a2a5c1ddb5c12203";
+        String pageId = "";
         
         try {
             // 创建更新属性

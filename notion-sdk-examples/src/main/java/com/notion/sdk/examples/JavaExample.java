@@ -26,13 +26,13 @@ public class JavaExample {
     private static final Logger logger = LoggerFactory.getLogger(JavaExample.class);
 
     // 注意：这些是示例 ID，实际使用时需要替换为真实的 Notion 页面和数据库 ID
-    private static final String pageId = "2725ee575bb380f9a2a5c1ddb5c12203";
-    private static final String databaseId = "2725ee575bb38076821bd1d0f7aaa4f1";
+    private static final String pageId = "";
+    private static final String databaseId = "";
     
     public static void main(String[] args) {
         // Replace with your actual Notion API token
         //String apiToken = System.getenv("NOTION_API_TOKEN");
-        String apiToken = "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";
+        String apiToken = "";
         if (apiToken == null || apiToken.trim().isEmpty()) {
             logger.error("Please set NOTION_API_TOKEN environment variable");
             return;

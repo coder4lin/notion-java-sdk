@@ -23,7 +23,7 @@ public class LoggingExample {
     
     public static void main(String[] args) {
         // 替换为你的实际 Notion API Token
-        String apiToken = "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";
+        String apiToken = "";
         
         if (apiToken == null || apiToken.trim().isEmpty()) {
             logger.error("请设置 NOTION_API_TOKEN 环境变量");

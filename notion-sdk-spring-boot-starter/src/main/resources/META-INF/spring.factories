@@ -1,0 +1,2 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.notion.sdk.spring.boot.autoconfigure.NotionAutoConfiguration

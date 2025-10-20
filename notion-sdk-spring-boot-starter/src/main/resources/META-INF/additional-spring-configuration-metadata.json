@@ -1,0 +1,64 @@
+{
+  "properties": [
+    {
+      "name": "notion.api-token",
+      "type": "java.lang.String",
+      "description": "Notion API token (required). Get it from https://www.notion.so/my-integrations",
+      "defaultValue": null
+    },
+    {
+      "name": "notion.base-url",
+      "type": "java.lang.String",
+      "description": "Base URL for Notion API",
+      "defaultValue": "https://api.notion.com/v1"
+    },
+    {
+      "name": "notion.connect-timeout",
+      "type": "java.lang.Integer",
+      "description": "Connection timeout in seconds",
+      "defaultValue": 30
+    },
+    {
+      "name": "notion.read-timeout",
+      "type": "java.lang.Integer",
+      "description": "Read timeout in seconds",
+      "defaultValue": 60
+    },
+    {
+      "name": "notion.write-timeout",
+      "type": "java.lang.Integer",
+      "description": "Write timeout in seconds",
+      "defaultValue": 60
+    },
+    {
+      "name": "notion.enable-logging",
+      "type": "java.lang.Boolean",
+      "description": "Enable/disable logging",
+      "defaultValue": true
+    },
+    {
+      "name": "notion.retry.max-retries",
+      "type": "java.lang.Integer",
+      "description": "Maximum number of retries for failed requests",
+      "defaultValue": 3
+    },
+    {
+      "name": "notion.retry.initial-delay",
+      "type": "java.time.Duration",
+      "description": "Initial delay before first retry",
+      "defaultValue": "1s"
+    },
+    {
+      "name": "notion.retry.max-delay",
+      "type": "java.time.Duration",
+      "description": "Maximum delay between retries",
+      "defaultValue": "10s"
+    },
+    {
+      "name": "notion.retry.backoff-multiplier",
+      "type": "java.lang.Double",
+      "description": "Backoff multiplier for exponential backoff",
+      "defaultValue": 2.0
+    }
+  ]
+}
